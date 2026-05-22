@@ -1,4 +1,6 @@
-﻿using KegTrackingAPI.DTOs;
+﻿
+
+using KegTrackingAPI.DTOs;
 using KegTrackingAPI.Services.Interfaces;
 using Microsoft.AspNetCore.Mvc;
 
@@ -28,4 +30,4 @@ namespace KegTrackingAPI.Controllers
             });
         }
     }
-    }
+}
