@@ -19,6 +19,12 @@ builder.Services.AddScoped<IAuthService, AuthService>();
 builder.Services.AddScoped<IKegRegistration, KegRegistrationRepository>();
 builder.Services.AddScoped<IKegRegistrationService, KegRegistrationServicecs>();
 builder.Services.AddScoped<JwtService>();
+builder.Services.AddScoped<IFiilingRepository, FiilingRepository>();
+builder.Services.AddScoped<IFiilingService, FiilingService>();
+
+   
+
+
 
 
 var app = builder.Build();

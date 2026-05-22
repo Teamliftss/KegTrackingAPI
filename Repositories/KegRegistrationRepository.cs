@@ -21,7 +21,7 @@ namespace KegTrackingAPI.Repositories
             try
             {
                 var parameters = new List<MySqlParameter>
-            { new MySqlParameter("p_keg_type_id", dto.Keg_Type_Id),
+            { new MySqlParameter("p_capacity_litres", dto.Keg_Type_Id),
                 new MySqlParameter("p_quantity", dto.Quantity),
                 new MySqlParameter("p_registered_by", dto.Registered_by) };
                 await _db.ExecuteNonQueryAsync("sp_keg_registration", parameters, ct);
